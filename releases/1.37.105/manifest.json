@@ -1,0 +1,32 @@
+{
+  "version": "1.37.105",
+  "channel": "stable",
+  "published": "2026-12-23T23:46:09Z",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://zerounseen.com/dl/1.37.105/zerounseen-linux-amd64",
+      "size": 21655712,
+      "sha256": "dc65a95164894ff89a03fc7ec42f9d3e2ed891876050f59dc62983b52ad36761"
+    },
+    "linux-amd64-fips": {
+      "url": "https://zerounseen.com/dl/1.37.105/zerounseen-linux-amd64-fips",
+      "size": 21508256,
+      "sha256": "93de284172d7ca68bcb5e88bd9835750dc882c41f8278667c4c290debd619313"
+    },
+    "linux-arm": {
+      "url": "https://zerounseen.com/dl/1.37.105/zerounseen-linux-arm",
+      "size": 20840608,
+      "sha256": "349764fb11d418683c7871e01116c9dcf27bfed4682aaec89f67eca408457a09"
+    },
+    "linux-arm64": {
+      "url": "https://zerounseen.com/dl/1.37.105/zerounseen-linux-arm64",
+      "size": 20185248,
+      "sha256": "04cd57d9bd4f899f83c6d090e94e3a95ea1e4492fcddd598a569157f500b1120"
+    },
+    "linux-arm64-fips": {
+      "url": "https://zerounseen.com/dl/1.37.105/zerounseen-linux-arm64-fips",
+      "size": 19988640,
+      "sha256": "9c166f72f3d8475f0264a39f183f2b5ba801a7c746a4138928289affee1614b7"
+    }
+  }
+}

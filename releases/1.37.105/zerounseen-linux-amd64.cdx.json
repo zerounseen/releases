@@ -1,0 +1,864 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:f2cd08f3-3135-46a7-b752-bfe33c35bcf9",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-24T00:46:07+01:00",
+  "tools": [
+   {
+    "vendor": "CycloneDX",
+    "name": "cyclonedx-gomod",
+    "version": "v1.12.0",
+    "hashes": [
+     {
+      "alg": "MD5",
+      "content": "5debacff27a933210af588702447a11d"
+     },
+     {
+      "alg": "SHA-1",
+      "content": "c8680a5897ad891758fd4f7a811e7bfb16c48609"
+     },
+     {
+      "alg": "SHA-256",
+      "content": "40026623f37d3c2f9c2c8e2f61561a60981ce803c68c7b4225242cfa4101eecd"
+     },
+     {
+      "alg": "SHA-384",
+      "content": "3bd417e7b3cb8d5968d3ef55665425e07a8df6e9186a93aa4d51186ce1947d1c5aa9eb969b14bbf24d249e20eb3c6996"
+     },
+     {
+      "alg": "SHA-512",
+      "content": "04899b3b53e069e77013cf5dc622ae527082c412545b60a13cdd8fd76e4b315f6a06afaab0f17d2a13c926e56042ee04ad11f1f50a5fd2786ac256c2aa18e47a"
+     }
+    ],
+    "externalReferences": [
+     {
+      "url": "https://github.com/CycloneDX/cyclonedx-gomod",
+      "type": "vcs"
+     },
+     {
+      "url": "https://cyclonedx.org",
+      "type": "website"
+     }
+    ]
+   }
+  ],
+  "component": {
+   "bom-ref": "pkg:golang/github.com/zerounseen/agent@v1.37.105?goarch=amd64&goos=linux&type=module#cmd/zerounseen",
+   "type": "application",
+   "name": "zerounseen",
+   "version": "1.37.105",
+   "purl": "pkg:golang/github.com/zerounseen/agent@v1.37.105?goarch=amd64&goos=linux&type=module#cmd/zerounseen",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://zerounseen.com"
+    },
+    {
+     "type": "distribution",
+     "url": "https://zerounseen.com/dl/1.37.105/zerounseen-linux-amd64"
+    }
+   ],
+   "description": "ZeroUnseen, the agent and the hub (one binary), for Linux amd64",
+   "supplier": {
+    "name": "MG Group",
+    "url": [
+     "https://zerounseen.com"
+    ]
+   },
+   "publisher": "MG Group",
+   "licenses": [
+    {
+     "license": {
+      "name": "ZeroUnseen licence (proprietary)",
+      "url": "https://zerounseen.com/terms.html"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "dc65a95164894ff89a03fc7ec42f9d3e2ed891876050f59dc62983b52ad36761"
+    }
+   ]
+  },
+  "properties": [
+   {
+    "name": "cdx:gomod:binary:name",
+    "value": "zerounseen-linux-amd64"
+   },
+   {
+    "name": "cdx:gomod:build:compiler",
+    "value": "gc"
+   },
+   {
+    "name": "cdx:gomod:build:env:CGO_ENABLED",
+    "value": "0"
+   },
+   {
+    "name": "cdx:gomod:build:env:GOARCH",
+    "value": "amd64"
+   },
+   {
+    "name": "cdx:gomod:build:env:GOOS",
+    "value": "linux"
+   },
+   {
+    "name": "cdx:gomod:build:env:GOVERSION",
+    "value": "go1.27.4"
+   },
+   {
+    "name": "cdx:gomod:build:vcs",
+    "value": "git"
+   },
+   {
+    "name": "cdx:gomod:build:vcs:modified",
+    "value": "true"
+   },
+   {
+    "name": "cdx:gomod:build:vcs:revision",
+    "value": "23da869db93b1cb25896c0178de836aaebb742a8"
+   },
+   {
+    "name": "cdx:gomod:build:vcs:time",
+    "value": "2026-12-23T11:21:25Z"
+   }
+  ],
+  "supplier": {
+   "name": "MG Group",
+   "url": [
+    "https://zerounseen.com"
+   ]
+  },
+  "manufacturer": {
+   "name": "MG Group",
+   "url": [
+    "https://zerounseen.com"
+   ]
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/coreos/go-oidc/v3@v3.22.0?type=module",
+   "type": "library",
+   "name": "github.com/coreos/go-oidc/v3",
+   "version": "v3.22.0",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "cbc33beea2f1ca781aaf0805d86c8cf01364b3195cbe87e1e68ff8edc64d03eb"
+    }
+   ],
+   "purl": "pkg:golang/github.com/coreos/go-oidc/v3@v3.22.0?goarch=amd64&goos=darwin&type=module",
+   "externalReferences": [
+    {
+     "url": "https://github.com/coreos/go-oidc",
+     "type": "vcs"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/dustin/go-humanize@v1.0.1?type=module",
+   "type": "library",
+   "name": "github.com/dustin/go-humanize",
+   "version": "v1.0.1",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "1b392163b4f954d8449301f43d52608f3f9f5f5ae106b47ba514f79839297826"
+    }
+   ],
+   "purl": "pkg:golang/github.com/dustin/go-humanize@v1.0.1?goarch=amd64&goos=darwin&type=module",
+   "externalReferences": [
+    {
+     "url": "https://github.com/dustin/go-humanize",
+     "type": "vcs"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/go-jose/go-jose/v4@v4.1.8?type=module",
+   "type": "library",
+   "name": "github.com/go-jose/go-jose/v4",
+   "version": "v4.1.8",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "937f1689f4eeb691aeaade889aaf715b53a00af9d616b8b4373ec59df88008cf"
+    }
+   ],
+   "purl": "pkg:golang/github.com/go-jose/go-jose/v4@v4.1.8?goarch=amd64&goos=darwin&type=module",
+   "externalReferences": [
+    {
+     "url": "https://github.com/go-jose/go-jose",
+     "type": "vcs"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/google/btree@v1.1.2?type=module",
+   "type": "library",
+   "name": "github.com/google/btree",
+   "version": "v1.1.2",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "c5fe2fe3570b23667a1716ca9bef01bbe9bc89f863d7926e67db1ad236423145"
+    }
+   ],
+   "purl": "pkg:golang/github.com/google/btree@v1.1.2?goarch=amd64&goos=darwin&type=module",
+   "externalReferences": [
+    {
+     "url": "https://github.com/google/btree",
+     "type": "vcs"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/google/uuid@v1.3.1?type=module",
+   "type": "library",
+   "name": "github.com/google/uuid",
+   "version": "v1.3.1",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2a325a27d8966778ce15921fd4ba9fe256834426ac8e5d010a69c41b191d2dbe"
+    }
+   ],
+   "purl": "pkg:golang/github.com/google/uuid@v1.3.1?goarch=amd64&goos=darwin&type=module",
+   "externalReferences": [
+    {
+     "url": "https://github.com/google/uuid",
+     "type": "vcs"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/mattn/go-isatty@v0.0.16?type=module",
+   "type": "library",
+   "name": "github.com/mattn/go-isatty",
+   "version": "v0.0.16",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "6eadd58c59affec3a31ed744866904578c75009b6f52f389d8f140679fa978a4"
+    }
+   ],
+   "purl": "pkg:golang/github.com/mattn/go-isatty@v0.0.16?goarch=amd64&goos=darwin&type=module",
+   "externalReferences": [
+    {
+     "url": "https://github.com/mattn/go-isatty",
+     "type": "vcs"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/ncruces/go-strftime@v0.1.9?type=module",
+   "type": "library",
+   "name": "github.com/ncruces/go-strftime",
+   "version": "v0.1.9",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "6d8d0c402dbc5000d098799a179760a4b98899c4a14a2da41d4f572dd871fdfe"
+    }
+   ],
+   "purl": "pkg:golang/github.com/ncruces/go-strftime@v0.1.9?goarch=amd64&goos=darwin&type=module",
+   "externalReferences": [
+    {
+     "url": "https://github.com/ncruces/go-strftime",
+     "type": "vcs"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/remyoudompheng/bigfft@v0.0.0-20230129092748-24d4a6f8daec?type=module",
+   "type": "library",
+   "name": "github.com/remyoudompheng/bigfft",
+   "version": "v0.0.0-20230129092748-24d4a6f8daec",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "5b4f4854973de2272ae0d8d8ddc95becb93c3b5a89f01741105f33d226d4d2b1"
+    }
+   ],
+   "purl": "pkg:golang/github.com/remyoudompheng/bigfft@v0.0.0-20230129092748-24d4a6f8daec?goarch=amd64&goos=darwin&type=module",
+   "externalReferences": [
+    {
+     "url": "https://github.com/remyoudompheng/bigfft",
+     "type": "vcs"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/vishvananda/netlink@v1.1.1-0.20211118161826-650dca95af54?type=module",
+   "type": "library",
+   "name": "github.com/vishvananda/netlink",
+   "version": "v1.1.1-0.20211118161826-650dca95af54",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f2686a7073ea4cc8523e8b258466228448127dcefbfbb2dad4fea4881ebef52a"
+    }
+   ],
+   "purl": "pkg:golang/github.com/vishvananda/netlink@v1.1.1-0.20211118161826-650dca95af54?goarch=amd64&goos=darwin&type=module",
+   "externalReferences": [
+    {
+     "url": "https://github.com/vishvananda/netlink",
+     "type": "vcs"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/vishvananda/netns@v0.0.0-20210104183010-2eb08e3e575f?type=module",
+   "type": "library",
+   "name": "github.com/vishvananda/netns",
+   "version": "v0.0.0-20210104183010-2eb08e3e575f",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "a78541ee4217a4e42f567d59693215a7edefb9801715edce244be36d46092da0"
+    }
+   ],
+   "purl": "pkg:golang/github.com/vishvananda/netns@v0.0.0-20210104183010-2eb08e3e575f?goarch=amd64&goos=darwin&type=module",
+   "externalReferences": [
+    {
+     "url": "https://github.com/vishvananda/netns",
+     "type": "vcs"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/zerounseen/core@v1.37.105?goarch=amd64&goos=linux&type=module",
+   "type": "library",
+   "name": "github.com/zerounseen/core",
+   "version": "v1.37.105",
+   "scope": "required",
+   "purl": "pkg:golang/github.com/zerounseen/core@v1.37.105?goarch=amd64&goos=linux&type=module",
+   "supplier": {
+    "name": "MG Group",
+    "url": [
+     "https://zerounseen.com"
+    ]
+   },
+   "licenses": [
+    {
+     "license": {
+      "name": "ZeroUnseen licence (proprietary)",
+      "url": "https://zerounseen.com/terms.html"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/crypto@v0.60.0?type=module",
+   "type": "library",
+   "name": "golang.org/x/crypto",
+   "version": "v0.60.0",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "65930a7384c94c1ef75d4e87ddc7c0948e5b3964e79f8ec3530028a79d95bff2"
+    }
+   ],
+   "purl": "pkg:golang/golang.org/x/crypto@v0.60.0?goarch=amd64&goos=darwin&type=module",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/net@v0.63.0?type=module",
+   "type": "library",
+   "name": "golang.org/x/net",
+   "version": "v0.63.0",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "1c2a1398d87d1290f53e92bc80134563881c4d8e0df8a4043bcca57c82aa149d"
+    }
+   ],
+   "purl": "pkg:golang/golang.org/x/net@v0.63.0?goarch=amd64&goos=darwin&type=module",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/oauth2@v0.38.0?type=module",
+   "type": "library",
+   "name": "golang.org/x/oauth2",
+   "version": "v0.38.0",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "b96ed741b72ed5ea22412eee309bcb3a33cc974e1b4db998d557913f1bdbb292"
+    }
+   ],
+   "purl": "pkg:golang/golang.org/x/oauth2@v0.38.0?goarch=amd64&goos=darwin&type=module",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/sys@v0.50.0?type=module",
+   "type": "library",
+   "name": "golang.org/x/sys",
+   "version": "v0.50.0",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7642991054c429a2ebd6c8e1b345a22aaa22f098f99c76d2dcd8e6c75528309b"
+    }
+   ],
+   "purl": "pkg:golang/golang.org/x/sys@v0.50.0?goarch=amd64&goos=darwin&type=module",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/time@v0.16.0?type=module",
+   "type": "library",
+   "name": "golang.org/x/time",
+   "version": "v0.16.0",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "bcc6faa6db337103247308914c0b8d354e748289bafbe43fea063684333a5431"
+    }
+   ],
+   "purl": "pkg:golang/golang.org/x/time@v0.16.0?goarch=amd64&goos=darwin&type=module",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.zx2c4.com/wireguard@v0.0.0-20261024220952-b3bc704ef0ee?type=module",
+   "type": "library",
+   "name": "golang.zx2c4.com/wireguard",
+   "version": "v0.0.0-20261024220952-b3bc704ef0ee",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "841c813cdfcffc1573279f75ac97ef3617682fde2f981b516e7570efb4092f6d"
+    }
+   ],
+   "purl": "pkg:golang/golang.zx2c4.com/wireguard@v0.0.0-20261024220952-b3bc704ef0ee?goarch=amd64&goos=darwin&type=module",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module",
+   "type": "library",
+   "name": "gopkg.in/yaml.v3",
+   "version": "v3.0.1",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7f1566fc6cc0cc45aa2c7baf72d23dd4a4bd8613669963a85aed174d8252ec20"
+    }
+   ],
+   "purl": "pkg:golang/gopkg.in/yaml.v3@v3.0.1?goarch=amd64&goos=darwin&type=module",
+   "externalReferences": [
+    {
+     "url": "https://github.com/go-yaml/yaml",
+     "type": "vcs"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "Apache-2.0 AND MIT"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/gvisor.dev/gvisor@v0.0.0-20250503011706-39ed1f5ac29c?type=module",
+   "type": "library",
+   "name": "gvisor.dev/gvisor",
+   "version": "v0.0.0-20250503011706-39ed1f5ac29c",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "9bfafb38cf98d93cb5b20050ed06f6ed58083015bc659853e202e75320c88732"
+    }
+   ],
+   "purl": "pkg:golang/gvisor.dev/gvisor@v0.0.0-20250503011706-39ed1f5ac29c?goarch=amd64&goos=darwin&type=module",
+   "licenses": [
+    {
+     "expression": "Apache-2.0 AND MIT"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/modernc.org/libc@v1.41.0?type=module",
+   "type": "library",
+   "name": "modernc.org/libc",
+   "version": "v1.41.0",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "83d60073a0642a580e46c5168fe270aa8075c14de8e031376ccdf2bc0de4f869"
+    }
+   ],
+   "purl": "pkg:golang/modernc.org/libc@v1.41.0?goarch=amd64&goos=darwin&type=module",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/modernc.org/mathutil@v1.6.0?type=module",
+   "type": "library",
+   "name": "modernc.org/mathutil",
+   "version": "v1.6.0",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7d17bdf8099895a7a3fbae09b04121a16b8060190eb5088c114ee7fd781f622e"
+    }
+   ],
+   "purl": "pkg:golang/modernc.org/mathutil@v1.6.0?goarch=amd64&goos=darwin&type=module",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/modernc.org/memory@v1.7.2?type=module",
+   "type": "library",
+   "name": "modernc.org/memory",
+   "version": "v1.7.2",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2a587dd12db5e66987f1cf603bdf10c5016c63e5b8e7513c027ce3a04d9e7b51"
+    }
+   ],
+   "purl": "pkg:golang/modernc.org/memory@v1.7.2?goarch=amd64&goos=darwin&type=module",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/modernc.org/sqlite@v1.29.5?type=module",
+   "type": "library",
+   "name": "modernc.org/sqlite",
+   "version": "v1.29.5",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f25fd240a0230ed645a3d96424b764f20f4910e798446e3f8214ad0c20938931"
+    }
+   ],
+   "purl": "pkg:golang/modernc.org/sqlite@v1.29.5?goarch=amd64&goos=darwin&type=module",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/stdlib@1.27.4",
+   "type": "library",
+   "name": "stdlib",
+   "version": "1.27.4",
+   "purl": "pkg:golang/stdlib@1.27.4",
+   "description": "The Go standard library the binary was built with",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/github.com/zerounseen/agent@v1.37.105?goarch=amd64&goos=linux&type=module#cmd/zerounseen",
+   "dependsOn": [
+    "pkg:golang/github.com/coreos/go-oidc/v3@v3.22.0?type=module",
+    "pkg:golang/github.com/dustin/go-humanize@v1.0.1?type=module",
+    "pkg:golang/github.com/go-jose/go-jose/v4@v4.1.8?type=module",
+    "pkg:golang/github.com/google/btree@v1.1.2?type=module",
+    "pkg:golang/github.com/google/uuid@v1.3.1?type=module",
+    "pkg:golang/github.com/mattn/go-isatty@v0.0.16?type=module",
+    "pkg:golang/github.com/ncruces/go-strftime@v0.1.9?type=module",
+    "pkg:golang/github.com/remyoudompheng/bigfft@v0.0.0-20230129092748-24d4a6f8daec?type=module",
+    "pkg:golang/github.com/vishvananda/netlink@v1.1.1-0.20211118161826-650dca95af54?type=module",
+    "pkg:golang/github.com/vishvananda/netns@v0.0.0-20210104183010-2eb08e3e575f?type=module",
+    "pkg:golang/github.com/zerounseen/core@v1.37.105?goarch=amd64&goos=linux&type=module",
+    "pkg:golang/golang.org/x/crypto@v0.60.0?type=module",
+    "pkg:golang/golang.org/x/net@v0.63.0?type=module",
+    "pkg:golang/golang.org/x/oauth2@v0.38.0?type=module",
+    "pkg:golang/golang.org/x/sys@v0.50.0?type=module",
+    "pkg:golang/golang.org/x/time@v0.16.0?type=module",
+    "pkg:golang/golang.zx2c4.com/wireguard@v0.0.0-20261024220952-b3bc704ef0ee?type=module",
+    "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module",
+    "pkg:golang/gvisor.dev/gvisor@v0.0.0-20250503011706-39ed1f5ac29c?type=module",
+    "pkg:golang/modernc.org/libc@v1.41.0?type=module",
+    "pkg:golang/modernc.org/mathutil@v1.6.0?type=module",
+    "pkg:golang/modernc.org/memory@v1.7.2?type=module",
+    "pkg:golang/modernc.org/sqlite@v1.29.5?type=module",
+    "pkg:golang/stdlib@1.27.4"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/coreos/go-oidc/v3@v3.22.0?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/github.com/dustin/go-humanize@v1.0.1?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/github.com/go-jose/go-jose/v4@v4.1.8?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/github.com/google/btree@v1.1.2?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/github.com/google/uuid@v1.3.1?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/github.com/mattn/go-isatty@v0.0.16?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/github.com/ncruces/go-strftime@v0.1.9?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/github.com/remyoudompheng/bigfft@v0.0.0-20230129092748-24d4a6f8daec?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/github.com/vishvananda/netlink@v1.1.1-0.20211118161826-650dca95af54?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/github.com/vishvananda/netns@v0.0.0-20210104183010-2eb08e3e575f?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/github.com/zerounseen/core@v1.37.105?goarch=amd64&goos=linux&type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/golang.org/x/crypto@v0.60.0?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/golang.org/x/net@v0.63.0?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/golang.org/x/oauth2@v0.38.0?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/golang.org/x/sys@v0.50.0?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/golang.org/x/time@v0.16.0?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/golang.zx2c4.com/wireguard@v0.0.0-20261024220952-b3bc704ef0ee?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/gvisor.dev/gvisor@v0.0.0-20250503011706-39ed1f5ac29c?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/modernc.org/libc@v1.41.0?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/modernc.org/mathutil@v1.6.0?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/modernc.org/memory@v1.7.2?type=module",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:golang/modernc.org/sqlite@v1.29.5?type=module",
+   "dependsOn": []
+  }
+ ],
+ "compositions": [
+  {
+   "aggregate": "complete",
+   "dependencies": [
+    "pkg:golang/github.com/zerounseen/agent@v0.0.0-20261223112125-23da869db93b+dirty?type=module#cmd/zerounseen"
+   ]
+  },
+  {
+   "aggregate": "unknown",
+   "dependencies": [
+    "pkg:golang/github.com/coreos/go-oidc/v3@v3.22.0?type=module",
+    "pkg:golang/github.com/dustin/go-humanize@v1.0.1?type=module",
+    "pkg:golang/github.com/go-jose/go-jose/v4@v4.1.8?type=module",
+    "pkg:golang/github.com/google/btree@v1.1.2?type=module",
+    "pkg:golang/github.com/google/uuid@v1.3.1?type=module",
+    "pkg:golang/github.com/mattn/go-isatty@v0.0.16?type=module",
+    "pkg:golang/github.com/ncruces/go-strftime@v0.1.9?type=module",
+    "pkg:golang/github.com/remyoudompheng/bigfft@v0.0.0-20230129092748-24d4a6f8daec?type=module",
+    "pkg:golang/github.com/vishvananda/netlink@v1.1.1-0.20211118161826-650dca95af54?type=module",
+    "pkg:golang/github.com/vishvananda/netns@v0.0.0-20210104183010-2eb08e3e575f?type=module",
+    "pkg:golang/../core@(devel)?type=module",
+    "pkg:golang/golang.org/x/crypto@v0.60.0?type=module",
+    "pkg:golang/golang.org/x/net@v0.63.0?type=module",
+    "pkg:golang/golang.org/x/oauth2@v0.38.0?type=module",
+    "pkg:golang/golang.org/x/sys@v0.50.0?type=module",
+    "pkg:golang/golang.org/x/time@v0.16.0?type=module",
+    "pkg:golang/golang.zx2c4.com/wireguard@v0.0.0-20261024220952-b3bc704ef0ee?type=module",
+    "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module",
+    "pkg:golang/gvisor.dev/gvisor@v0.0.0-20250503011706-39ed1f5ac29c?type=module",
+    "pkg:golang/modernc.org/libc@v1.41.0?type=module",
+    "pkg:golang/modernc.org/mathutil@v1.6.0?type=module",
+    "pkg:golang/modernc.org/memory@v1.7.2?type=module",
+    "pkg:golang/modernc.org/sqlite@v1.29.5?type=module"
+   ]
+  }
+ ]
+}
