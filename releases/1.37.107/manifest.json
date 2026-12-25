@@ -1,0 +1,32 @@
+{
+  "version": "1.37.107",
+  "channel": "stable",
+  "published": "2026-12-25T08:38:21Z",
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://zerounseen.com/dl/1.37.107/zerounseen-linux-amd64",
+      "size": 21676192,
+      "sha256": "75cb9e2fd06fb8e6e0c740b2d3e148ca5376f1d00988274c19628dfd184a17a6"
+    },
+    "linux-amd64-fips": {
+      "url": "https://zerounseen.com/dl/1.37.107/zerounseen-linux-amd64-fips",
+      "size": 21528736,
+      "sha256": "9867f8e5b0a2a19cecf418b0de9407f0733c5a3061dce389f311319b2153d396"
+    },
+    "linux-arm": {
+      "url": "https://zerounseen.com/dl/1.37.107/zerounseen-linux-arm",
+      "size": 20906144,
+      "sha256": "9ad063de37da446822d52cd107a1ca4bc2cea440627a71f769d19e352f2ab51e"
+    },
+    "linux-arm64": {
+      "url": "https://zerounseen.com/dl/1.37.107/zerounseen-linux-arm64",
+      "size": 20185248,
+      "sha256": "ba8df5a093a1ced2aa204e2de880d91f03f2e0b49ded6dc631eb90c650b8cb74"
+    },
+    "linux-arm64-fips": {
+      "url": "https://zerounseen.com/dl/1.37.107/zerounseen-linux-arm64-fips",
+      "size": 20119712,
+      "sha256": "2d0cff7a638e9cded56e6270ae0d3586e434873b927d5f9fbbf6d176f915dcec"
+    }
+  }
+}
