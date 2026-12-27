@@ -1,0 +1,238 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "components": [
+  {
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "63c0d9c602c7b1542deab63d66b92483e8faed2eefbffd45daf88e58a3e955e0"
+    }
+   ],
+   "name": "fyne.io/systray",
+   "purl": "pkg:golang/fyne.io/systray@v1.12.2?goarch=arm64&goos=linux&type=module",
+   "scope": "required",
+   "type": "library",
+   "version": "v1.12.2"
+  },
+  {
+   "externalReferences": [
+    {
+     "type": "vcs",
+     "url": "https://github.com/godbus/dbus"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "1768140b2fbe34c2311a6a3d27ecf995effe642f16d4e81e479d4fe22f5907f5"
+    }
+   ],
+   "name": "github.com/godbus/dbus/v5",
+   "purl": "pkg:golang/github.com/godbus/dbus/v5@v5.2.4?goarch=arm64&goos=linux&type=module",
+   "scope": "required",
+   "type": "library",
+   "version": "v5.2.4"
+  },
+  {
+   "externalReferences": [
+    {
+     "type": "vcs",
+     "url": "https://github.com/zalando/go-keyring"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "1db057bac8ab737dad96efe3a803f87cefe8515b0090dbbf0a794f2f2a17cab8"
+    }
+   ],
+   "name": "github.com/zalando/go-keyring",
+   "purl": "pkg:golang/github.com/zalando/go-keyring@v0.2.9?goarch=arm64&goos=linux&type=module",
+   "scope": "required",
+   "type": "library",
+   "version": "v0.2.9"
+  },
+  {
+   "description": "The Go standard library and runtime the binary was built with",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "name": "stdlib",
+   "purl": "pkg:golang/stdlib@1.27.4",
+   "type": "library",
+   "version": "1.27.4"
+  }
+ ],
+ "compositions": [
+  {
+   "aggregate": "complete",
+   "dependencies": [
+    "pkg:golang/github.com/zerounseen/desktop@v0.0.0-20261227161314-de5f93f81a29+dirty?type=module#cmd/zerounseen-desktop"
+   ]
+  },
+  {
+   "aggregate": "unknown",
+   "dependencies": [
+    "pkg:golang/fyne.io/systray@v1.12.2?type=module",
+    "pkg:golang/github.com/godbus/dbus/v5@v5.2.4?type=module",
+    "pkg:golang/github.com/zalando/go-keyring@v0.2.9?type=module"
+   ]
+  }
+ ],
+ "metadata": {
+  "component": {
+   "description": "ZeroUnseen for the Linux desktop: the state of a ZeroUnseen fleet in the tray (linux/arm64)",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://zerounseen.com"
+    },
+    {
+     "type": "distribution",
+     "url": "https://zerounseen.com/dl/desktop/0.1.3/"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "8b738a84e5f0ee0a7a87987a09c881c75ecbe5a92ac844824d02e394d2f026f7"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "name": "ZeroUnseen licence (proprietary)",
+      "url": "https://zerounseen.com/terms.html"
+     }
+    }
+   ],
+   "name": "zerounseen-desktop",
+   "publisher": "MG Group",
+   "purl": "pkg:generic/zerounseen-desktop@0.1.3?arch=arm64&os=linux",
+   "supplier": {
+    "name": "MG Group",
+    "url": [
+     "https://zerounseen.com"
+    ]
+   },
+   "type": "application",
+   "version": "0.1.3"
+  },
+  "properties": [
+   {
+    "name": "cdx:gomod:binary:hash:MD5",
+    "value": "b9d519f3c893dd9596cd2ec414d35f1c"
+   },
+   {
+    "name": "cdx:gomod:binary:hash:SHA-1",
+    "value": "f222ee552a758f6605e7bcf01f8b62765bba6808"
+   },
+   {
+    "name": "cdx:gomod:binary:hash:SHA-256",
+    "value": "8b738a84e5f0ee0a7a87987a09c881c75ecbe5a92ac844824d02e394d2f026f7"
+   },
+   {
+    "name": "cdx:gomod:binary:hash:SHA-384",
+    "value": "1247650441a06829522156b75f9bc38997316341ae7c55e9435899adbe0f08d6054fd3dc91be9bccb7bac72751a6369d"
+   },
+   {
+    "name": "cdx:gomod:binary:hash:SHA-512",
+    "value": "bc370a02ce2e7a6ce85e17648ae856bf8a72d26a4227831a92dbd4a143dfc979b56e95a9ef52f91f675e3b410959c85e6bcbe88c8206f6d94e14fd21cd6a81f0"
+   },
+   {
+    "name": "cdx:gomod:binary:name",
+    "value": "zerounseen-desktop-linux-arm64"
+   },
+   {
+    "name": "cdx:gomod:build:compiler",
+    "value": "gc"
+   },
+   {
+    "name": "cdx:gomod:build:env:CGO_ENABLED",
+    "value": "0"
+   },
+   {
+    "name": "cdx:gomod:build:env:GOARCH",
+    "value": "arm64"
+   },
+   {
+    "name": "cdx:gomod:build:env:GOOS",
+    "value": "linux"
+   },
+   {
+    "name": "cdx:gomod:build:env:GOVERSION",
+    "value": "go1.27.4"
+   },
+   {
+    "name": "cdx:gomod:build:vcs",
+    "value": "git"
+   },
+   {
+    "name": "cdx:gomod:build:vcs:modified",
+    "value": "true"
+   },
+   {
+    "name": "cdx:gomod:build:vcs:revision",
+    "value": "de5f93f81a29949674673c0dc0e4861f3720ce80"
+   },
+   {
+    "name": "cdx:gomod:build:vcs:time",
+    "value": "2026-12-27T16:13:14Z"
+   }
+  ],
+  "supplier": {
+   "name": "MG Group",
+   "url": [
+    "https://zerounseen.com"
+   ]
+  },
+  "timestamp": "2026-12-27T19:40:05+01:00",
+  "tools": [
+   {
+    "externalReferences": [
+     {
+      "type": "vcs",
+      "url": "https://github.com/CycloneDX/cyclonedx-gomod"
+     },
+     {
+      "type": "website",
+      "url": "https://cyclonedx.org"
+     }
+    ],
+    "hashes": [
+     {
+      "alg": "MD5",
+      "content": "5debacff27a933210af588702447a11d"
+     },
+     {
+      "alg": "SHA-1",
+      "content": "c8680a5897ad891758fd4f7a811e7bfb16c48609"
+     },
+     {
+      "alg": "SHA-256",
+      "content": "40026623f37d3c2f9c2c8e2f61561a60981ce803c68c7b4225242cfa4101eecd"
+     },
+     {
+      "alg": "SHA-384",
+      "content": "3bd417e7b3cb8d5968d3ef55665425e07a8df6e9186a93aa4d51186ce1947d1c5aa9eb969b14bbf24d249e20eb3c6996"
+     },
+     {
+      "alg": "SHA-512",
+      "content": "04899b3b53e069e77013cf5dc622ae527082c412545b60a13cdd8fd76e4b315f6a06afaab0f17d2a13c926e56042ee04ad11f1f50a5fd2786ac256c2aa18e47a"
+     }
+    ],
+    "name": "cyclonedx-gomod",
+    "vendor": "CycloneDX",
+    "version": "v1.12.0"
+   }
+  ]
+ },
+ "serialNumber": "urn:uuid:f956938d-520c-4852-8c51-72ac68570936",
+ "specVersion": "1.6",
+ "version": 1
+}
