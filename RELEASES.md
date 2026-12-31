@@ -4,6 +4,7 @@ Newest first. What changed in each: https://zerounseen.com/download.html#changes
 
 | Version | Signed | Checksums |
 |---|---|---|
+| [1.37.117](releases/1.37.117/) | 2026-12-31 14:28:38 UTC | [SHA256SUMS](releases/1.37.117/SHA256SUMS) |
 | [1.37.116](releases/1.37.116/) | 2026-12-31 13:39:09 UTC | [SHA256SUMS](releases/1.37.116/SHA256SUMS) |
 | [1.37.114](releases/1.37.114/) | 2026-12-31 09:48:36 UTC | [SHA256SUMS](releases/1.37.114/SHA256SUMS) |
 | [1.37.113](releases/1.37.113/) | 2026-12-29 20:16:42 UTC | [SHA256SUMS](releases/1.37.113/SHA256SUMS) |
